@@ -26,6 +26,7 @@ A collection of Medical MCP servers.
 - [ChristianHinge/dicom-mcp](https://github.com/ChristianHinge/dicom-mcp) - A Model Context Protocol server for DICOM (Digital Imaging and Communications in Medicine) interactions.
 - [erinheit451/supplement-advisor-mcp](https://github.com/erinheit451/supplement-advisor-mcp) - An MCP server for evidence-based dietary supplement guidance: cost-per-effective-dose recommendations, form/bioavailability comparisons, medication-nutrient interaction checks, and clinical dosing with PubMed citations.
 - [fluxinc/dicom-mcp-server](https://github.com/fluxinc/dicom-mcp-server) - A Model Context Protocol (MCP) server for DICOM connectivity testing.
+- [fulcradynamics/fulcra-context-mcp](https://github.com/fulcradynamics/fulcra-context-mcp) - Official Fulcra MCP server for querying your own health data (sleep, heart rate, workouts, wearable metrics), plus location, calendar and annotations, with OAuth-scoped access.
 - [grll/pubmedmcp](https://github.com/grll/pubmedmcp) - A MCP server that allows to search and fetch articles from PubMed.
 - [iddogino/HealthMCP](https://github.com/iddogino/HealthMCP) - MCP integration for syncing Apple Health data from an iPhone to a paired client. The project documents client-side encryption and OAuth pairing.
 - [jackkuo666/medrxiv-mcp-server](https://github.com/jackkuo666/medrxiv-mcp-server) - A bridge between AI assistants and medRxiv's preprint repository through the Model Context Protocol (MCP).
