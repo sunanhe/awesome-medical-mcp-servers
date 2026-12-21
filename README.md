@@ -33,6 +33,7 @@ A collection of Medical MCP servers.
 - [Kartha-AI/agentcare-mcp](https://github.com/Kartha-AI/agentcare-mcp) - A Model Context Protocol (MCP) server that provides healthcare tools and prompts for interacting with FHIR data and medical resources on EMRs like Cerner and Epic using Claude Desktop and Goose Desktop.
 - [MoleCare/molecare-mcp](https://github.com/MoleCare/molecare-mcp) - Educational dermatology reference for lesion terminology, ABCDE criteria, and terminology mapping. Local mock mode is available; not for diagnosis.
 - [OMOPHub/omophub-mcp](https://github.com/OMOPHub/omophub-mcp) - MCP server for searching and mapping OMOP standardized vocabularies, including SNOMED CT, ICD-10, LOINC, and RxNorm.
+- [OpiCalc MCP](https://github.com/jjingofarouk/opicalc-mcp) - Local stdio server for structured clinical drug search, medication interaction screening, supported clinical calculations and guideline search via the authenticated OpiCalc API.
 - [PantelisGeorgiadis/dicomweb-mcp-server](https://github.com/PantelisGeorgiadis/dicomweb-mcp-server) - A DICOMweb Model Context Protocol (MCP) server implementation.
 - [peter-fusek/oncofiles](https://github.com/peter-fusek/oncofiles) - AI-powered medical document management for cancer patients. Connects Google Drive, Gmail, and Calendar to any MCP client.
 - [rikachu225/mcp-pubmed-server](https://github.com/rikachu225/mcp-pubmed-server) - An MCP server implementation for accessing PubMed data with focus on open access content.
