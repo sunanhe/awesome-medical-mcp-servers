@@ -28,6 +28,7 @@ A collection of Medical MCP servers.
 - [fluxinc/dicom-mcp-server](https://github.com/fluxinc/dicom-mcp-server) - A Model Context Protocol (MCP) server for DICOM connectivity testing.
 - [grll/pubmedmcp](https://github.com/grll/pubmedmcp) - A MCP server that allows to search and fetch articles from PubMed.
 - [iddogino/HealthMCP](https://github.com/iddogino/HealthMCP) - MCP integration for syncing Apple Health data from an iPhone to a paired client. The project documents client-side encryption and OAuth pairing.
+- [indaga-ai/indaga-mcp](https://github.com/indaga-ai/indaga-mcp) - Hosted MCP server that lets Claude, ChatGPT or another assistant read a person's own Indaga DNA record and ask about their report. OAuth sign-in; needs an Indaga account. Research and wellness, not medical advice.
 - [jackkuo666/medrxiv-mcp-server](https://github.com/jackkuo666/medrxiv-mcp-server) - A bridge between AI assistants and medRxiv's preprint repository through the Model Context Protocol (MCP).
 - [johnyquest7/Medical_calculator_MCP](https://github.com/johnyquest7/Medical_calculator_MCP) - An MCP server for medical calculations.
 - [Kartha-AI/agentcare-mcp](https://github.com/Kartha-AI/agentcare-mcp) - A Model Context Protocol (MCP) server that provides healthcare tools and prompts for interacting with FHIR data and medical resources on EMRs like Cerner and Epic using Claude Desktop and Goose Desktop.
