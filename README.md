@@ -30,6 +30,7 @@ A collection of Medical MCP servers.
 - [iddogino/HealthMCP](https://github.com/iddogino/HealthMCP) - MCP integration for syncing Apple Health data from an iPhone to a paired client. The project documents client-side encryption and OAuth pairing.
 - [jackkuo666/medrxiv-mcp-server](https://github.com/jackkuo666/medrxiv-mcp-server) - A bridge between AI assistants and medRxiv's preprint repository through the Model Context Protocol (MCP).
 - [johnyquest7/Medical_calculator_MCP](https://github.com/johnyquest7/Medical_calculator_MCP) - An MCP server for medical calculations.
+- [jonasspezia/teledoc-evidencias-medicas](https://github.com/jonasspezia/teledoc-evidencias-medicas) - Hosted read-only MCP server for medical guidelines, PubMed, SciELO, Brazil's public health (SUS) protocols with page numbers, ICD-10/SIGTAP codes and citation checking. Portuguese and English, no account.
 - [Kartha-AI/agentcare-mcp](https://github.com/Kartha-AI/agentcare-mcp) - A Model Context Protocol (MCP) server that provides healthcare tools and prompts for interacting with FHIR data and medical resources on EMRs like Cerner and Epic using Claude Desktop and Goose Desktop.
 - [MoleCare/molecare-mcp](https://github.com/MoleCare/molecare-mcp) - Educational dermatology reference for lesion terminology, ABCDE criteria, and terminology mapping. Local mock mode is available; not for diagnosis.
 - [OMOPHub/omophub-mcp](https://github.com/OMOPHub/omophub-mcp) - MCP server for searching and mapping OMOP standardized vocabularies, including SNOMED CT, ICD-10, LOINC, and RxNorm.
