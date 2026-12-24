@@ -18,6 +18,7 @@ A collection of Medical MCP servers.
 
 ## Servers
 
+- [Magent](https://magentlab.com/docs/mcp) - 844 clinical tools for AI agents: 842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC code lookup via hosted Streamable HTTP MCP (`https://api.magentlab.com/mcp`) or `npx -y @magentlab/mcp` ($0.005 USDC on Base via x402). Not a medical device. Not a diagnosis or dosing recommendation.
 - [379173546hotmail-hub/stackbiomed-mcp-biobench](https://github.com/379173546hotmail-hub/stackbiomed-mcp-biobench) - Local read-only MCP server for looking up supplement labels, NIH nutrient upper-limit references, and cited drug–nutrient literature; includes a benchmark dataset.
 - [acashmoney/bio-mcp](https://github.com/acashmoney/bio-mcp) - A Model Context Protocol (MCP) server designed to enhance large language models with protein structure analysis capabilities.
 - [andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) - An MCP server that provides access to PubMed articles through the Entrez API.
