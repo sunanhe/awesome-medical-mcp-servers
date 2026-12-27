@@ -42,6 +42,8 @@ A collection of Medical MCP servers.
 - [Verateca/Verateca-mcp](https://github.com/Verateca/Verateca-mcp) - Hosted read-only MCP server for dietary supplement label lookup, ingredient totals, and country-specific published upper limits.
 - [zhaoyouj/mcp-slicer](https://github.com/zhaoyouj/mcp-slicer) - MCP-Slicer connects 3D Slicer with model clients like Claude Desktop or Cline through the Model Context Protocol (MCP), enabling direct interaction and control of 3D Slicer. This integration allows for medical image processing, scene creation, and manipulation using natural language.
 
+- [Humanome 3D Anatomy MCP](https://humanome.co/connect) - Hosted, read-only Streamable HTTP MCP server (`https://humanome.co/mcp`, Official MCP Registry `co.humanome/humanome` v1.5.0, npm stdio `npx -y humanome-mcp`) with 29 tools for interactive 3D human anatomy quizzes (2,585+ structures), real microscope histology slide identification, 171-muscle OIA lookup, Spring 2027 lab practical mapping, zero-login LMS embeds, and clinical board pathways (USMLE, PANCE, NCLEX, NPTE, INBDE, UKMLA, MCCQE). Zero authentication required; CC BY-SA 4.0 open feeds.
+
 ## Acknowledgements
 
 - [@punkpeye](https://github.com/punkpeye) for creating the original [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) repository.
