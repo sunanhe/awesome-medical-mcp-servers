@@ -35,6 +35,7 @@ A collection of Medical MCP servers.
 - [OMOPHub/omophub-mcp](https://github.com/OMOPHub/omophub-mcp) - MCP server for searching and mapping OMOP standardized vocabularies, including SNOMED CT, ICD-10, LOINC, and RxNorm.
 - [OpiCalc MCP](https://github.com/jjingofarouk/opicalc-mcp) - Local stdio server for structured clinical drug search, medication interaction screening, supported clinical calculations and guideline search via the authenticated OpiCalc API.
 - [PantelisGeorgiadis/dicomweb-mcp-server](https://github.com/PantelisGeorgiadis/dicomweb-mcp-server) - A DICOMweb Model Context Protocol (MCP) server implementation.
+- [PeptidesFor/pet-peptide-check](https://github.com/PeptidesFor/pet-peptide-check) - Hosted read-only MCP server for pet owners: checks shops that sell peptides for dogs, cats and horses, and looks up peptides and conditions with sources. Gives no doses.
 - [peter-fusek/oncofiles](https://github.com/peter-fusek/oncofiles) - AI-powered medical document management for cancer patients. Connects Google Drive, Gmail, and Calendar to any MCP client.
 - [rikachu225/mcp-pubmed-server](https://github.com/rikachu225/mcp-pubmed-server) - An MCP server implementation for accessing PubMed data with focus on open access content.
 - [ryoureddy/medadapt-content-server](https://github.com/ryoureddy/medadapt-content-server) - A specialized Model Context Protocol (MCP) server for Claude Desktop that enhances AI-assisted medical learning by fetching and processing educational resources from PubMed, NCBI Bookshelf, and user-provided documents.
